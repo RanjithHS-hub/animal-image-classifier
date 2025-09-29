@@ -1,0 +1,49 @@
+{
+  "dog": {
+    "family": "Canidae",
+    "features": ["Furry coat", "Pointed ears", "Tail varies", "Domesticated"]
+  },
+  "cat": {
+    "family": "Felidae",
+    "features": ["Sharp claws", "Whiskers", "Retractable claws", "Domesticated"]
+  },
+  "lion": {
+    "family": "Felidae",
+    "features": ["Mane in males", "Powerful build", "Roaring sound", "Carnivorous"]
+  },
+  "horse": {
+    "family": "Equidae",
+    "features": ["Hooves", "Long tail", "Mane", "Domesticated or wild"]
+  },
+  "cow": {
+    "family": "Bovidae",
+    "features": ["Hooves", "Large body", "Herbivorous", "Domesticated for milk or meat"]
+  },
+  "elephant": {
+    "family": "Elephantidae",
+    "features": ["Large ears", "Trunk", "Tusks", "Herbivorous"]
+  },
+  "squarel": {
+    "family": "Sciuridae",
+    "features": ["Bushy tail", "Small body", "Sharp claws", "Climbs trees", "Herbivorous/omnivorous"]
+  },
+  "sheep": {
+  "family": "Bovidae",
+  "features": ["Woolly coat", "Medium-sized body", "Hooves", "Grazes on grass", "Herbivorous"]
+},
+"cheetah": {
+  "family": "Felidae",
+  "features": ["Slender body", "Black tear marks on face", "Spotted coat", "Fastest land animal"]
+},
+
+"tiger": {
+  "family": "Felidae",
+  "features": ["Orange coat with black stripes", "Strong swimmer", "Largest big cat", "Solitary hunter"]
+},
+
+"leopard": {
+  "family": "Felidae",
+  "features": ["Golden coat with rosettes", "Climbs trees easily", "Stealthy hunter", "Adaptable to habitats"]
+}
+
+}
